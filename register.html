@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="vi">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Đăng ký</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<h2>Đăng ký</h2>
+<input id="u" placeholder="Tên đăng nhập">
+<input id="p" type="password" placeholder="Mật khẩu">
+<button onclick="reg()">Tạo tài khoản</button>
+<p><a href="index.html">Quay lại đăng nhập</a></p>
+<script>
+function reg(){
+ const u=document.getElementById('u').value,p=document.getElementById('p').value;
+ if(!u||!p) return alert('Thiếu thông tin');
+ const users=JSON.parse(localStorage.users||'{}');
+ if(users[u]) return alert('Đã tồn tại');
+ users[u]={p,coin:1000};
+ localStorage.users=JSON.stringify(users);
+ alert('Đã tạo'); location.href='index.html';
+}
+</script>
+</body></html>

@@ -1,0 +1,8 @@
+body{background:#0b0b0b;color:#fff;font-family:Arial}
+.hide{display:none}
+header{display:flex;justify-content:space-between;align-items:center}
+.panel{background:#1b1b1b;border:2px solid #d4af37;border-radius:16px;padding:12px;margin:12px}
+.btns{display:flex;gap:10px}
+button{padding:12px;border-radius:12px;border:none;font-weight:700}
+.tai{background:#f5c542}.xiu{background:#4aa3df}
+.dice{text-align:center;font-size:42px}

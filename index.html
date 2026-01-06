@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Game Tài Xỉu</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <div id="auth">
+    <h2>Đăng nhập</h2>
+    <input id="u" placeholder="Tên đăng nhập">
+    <input id="p" type="password" placeholder="Mật khẩu">
+    <button onclick="login()">Đăng nhập</button>
+    <p>Chưa có tài khoản? <a href="register.html">Đăng ký</a></p>
+  </div>
+  <div id="game" class="hide">
+    <header>
+      <div>⏱ <span id="t">60</span>s</div>
+      <div>Coin: <b id="coin">0</b></div>
+      <button onclick="logout()">Thoát</button>
+    </header>
+    <section class="panel">
+      <div class="dice" id="dice">🎲 🎲 🎲</div>
+      <div class="result" id="res">Chờ kết quả…</div>
+      <div class="btns">
+        <button class="tai" onclick="bet('tai')">TÀI</button>
+        <button class="xiu" onclick="bet('xiu')">XỈU</button>
+      </div>
+    </section>
+    <section class="panel">
+      <h3>Nạp coin</h3>
+      <input id="depAmt" type="number" placeholder="Số coin">
+      <button onclick="deposit()">Gửi yêu cầu</button>
+      <h3>Rút coin</h3>
+      <input id="bank" placeholder="Ngân hàng">
+      <input id="name" placeholder="Tên tài khoản">
+      <input id="acc" placeholder="Số tài khoản">
+      <input id="wdAmt" type="number" placeholder="Số coin">
+      <button onclick="withdraw()">Gửi yêu cầu</button>
+      <p id="msg"></p>
+    </section>
+    <footer>Game mô phỏng dùng coin</footer>
+  </div>
+</div>
+<script src="app.js"></script>
+</body></html>
